@@ -1,0 +1,88 @@
+Title:
+Build a professional, modern, animated single-page website for “Techethix” — an IT startup focused on combining Technology and Ethics to help small businesses grow through innovative digital solutions.
+
+Website Goal:
+
+Create a visually striking, animation-rich, and interactive single-page website that builds brand identity, showcases our vision, services, projects, and team, and encourages business inquiries.
+
+Theme & Design Style:
+
+Modern Tech Startup aesthetic with a vibrant color palette (suggested: deep blue, electric teal, white, and soft gray).
+
+Smooth motion scroll animations for transitions between sections.
+
+Professional typography with bold headings and clean readability.
+
+Balanced use of illustrations, gradients, and subtle glows for a futuristic look.
+
+Ensure responsive design for all devices.
+
+Tech Stack Requirement:
+
+Build with MERN stack (MongoDB, Express.js, React.js, Node.js).
+
+Incorporate Framer Motion or similar for animations.
+
+Include EmailJS or Nodemailer for contact form submission.
+
+Website Structure:
+1️⃣ Home Section
+
+Eye-catching animated hero banner with the tagline:
+“Where Technology Meets Ethics — Building Smarter Digital Futures.”
+
+Include CTA button: “Let’s Build Together” scrolling to Contact or Services.
+
+Background animation (e.g., particle effect, code waves, or geometric shapes).
+
+2️⃣ Vision & Team Section
+
+Vision statement:
+“At Techethix, we blend innovation with integrity. Our goal is to make technology accessible, ethical, and empowering for small and local businesses.”
+
+Introduce core team members with hover effects or animated reveal cards.
+
+3️⃣ Services Section
+
+Grid or card-style layout describing services like:
+
+Web & App Development
+
+AI and Automation Solutions
+
+IT Consultancy
+
+Branding & Digital Transformation
+
+Add animated icons or floating 3D cards.
+
+Include a pricing/service package table for clarity.
+
+4️⃣ About Us Section
+
+Short story of Techethix: how the startup was born from a belief in ethical innovation.
+
+Mention dedication to supporting SMEs and startups.
+
+Optionally include a timeline animation of your journey.
+
+5️⃣ Projects / Portfolio Section
+
+Interactive carousel or 3D portfolio cards displaying sample or past projects.
+
+Each project card to include hover animation revealing brief details or tech used.
+
+Add client testimonials slider below portfolio.
+
+6️⃣ Contact Us Section
+
+Simple, professional contact form (Name, Email, Message) integrated with EmailJS or backend.
+
+Display business email and social links (LinkedIn, Instagram, GitHub).
+
+Include an embedded Google Map (optional).
+
+7️⃣ Footer
+
+Minimal and elegant footer with copyright, quick links, and slogan:
+“Techethix — Technology with Ethics.”
